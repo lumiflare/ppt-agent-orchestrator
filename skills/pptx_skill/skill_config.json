@@ -1,0 +1,25 @@
+{
+    "skill_name": "pptx_skill",
+    "description": "Convert HTML designs to PowerPoint presentations using python-pptx",
+    "version": "1.0.0",
+    "base_skill": "pptx",
+    "output_format": "pptx",
+    "dependencies": [
+        "python-pptx",
+        "markitdown",
+        "defusedxml",
+        "Pillow"
+    ],
+    "capabilities": [
+        "html_to_pptx_conversion",
+        "slide_generation",
+        "layout_management",
+        "text_formatting",
+        "visual_element_placement"
+    ],
+    "presentation_settings": {
+        "slide_width": 10,
+        "slide_height": 7.5,
+        "unit": "inches"
+    }
+}

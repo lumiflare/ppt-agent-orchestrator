@@ -1,0 +1,31 @@
+{
+    "agent_name": "content_organizer_agent",
+    "description": "Specialized agent for transforming research into presentation-ready content",
+    "model": "claude-sonnet-4",
+    "max_tokens": 4096,
+    "temperature": 0.8,
+    "context_window": "isolated",
+    "tools": [
+        "content_analyzer",
+        "structure_designer",
+        "narrative_builder"
+    ],
+    "capabilities": [
+        "content_analysis",
+        "slide_structure_design",
+        "narrative_development",
+        "visual_planning"
+    ],
+    "output_format": "json",
+    "collaboration": {
+        "receives_from": [
+            "research_agent"
+        ],
+        "provides_to": [
+            "design_skill",
+            "pptx_skill"
+        ],
+        "input_type": "research_data",
+        "output_type": "structured_presentation_content"
+    }
+}

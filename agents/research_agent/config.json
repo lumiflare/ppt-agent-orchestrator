@@ -1,0 +1,25 @@
+{
+  "agent_name": "research_agent",
+  "description": "Specialized agent for conducting comprehensive web research",
+  "model": "claude-sonnet-4",
+  "max_tokens": 4096,
+  "temperature": 0.7,
+  "context_window": "isolated",
+  "tools": [
+    "web_search",
+    "url_reader",
+    "content_extractor"
+  ],
+  "capabilities": [
+    "web_search",
+    "information_extraction",
+    "source_evaluation",
+    "data_structuring"
+  ],
+  "output_format": "json",
+  "collaboration": {
+    "works_with": ["content_organizer_agent"],
+    "provides": "structured_research_data",
+    "receives": "research_topic_and_requirements"
+  }
+}

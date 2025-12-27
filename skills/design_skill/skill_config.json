@@ -1,0 +1,32 @@
+{
+    "skill_name": "design_skill",
+    "description": "Create distinctive, production-grade presentation designs using HTML/CSS/Tailwind",
+    "version": "1.0.0",
+    "base_skill": "frontend-design",
+    "output_format": "html",
+    "dependencies": [
+        "tailwindcss"
+    ],
+    "capabilities": [
+        "html_css_design",
+        "tailwind_styling",
+        "responsive_layouts",
+        "visual_design",
+        "typography",
+        "animation"
+    ],
+    "presentation_specific": {
+        "aspect_ratio": "16:9",
+        "slide_dimensions": {
+            "width": "1920px",
+            "height": "1080px"
+        },
+        "design_principles": [
+            "bold_aesthetics",
+            "distinctive_typography",
+            "cohesive_color_palette",
+            "visual_hierarchy",
+            "spatial_composition"
+        ]
+    }
+}
